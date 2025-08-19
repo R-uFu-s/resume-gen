@@ -13,7 +13,7 @@ class ResumeProject:
         self.rep = rep
     
     def to_latex(self) -> str:
-        keywords_str = ", ".join(self.keywords)
+        keywords_str = ", ".join(kw.replace("#", "\\#") for kw in self.keywords)
         bullets = "\n".join(f"    \\item {bp}" for bp in self.bullet_points)
         url_line = f"\n    \\ResumeUrl{{{self.project_url}}}{{Project Repo}}" if self.project_url else ""
         return (
@@ -52,7 +52,7 @@ projects: list[ResumeProject] = [
     ),
     ResumeProject(
         title="A Malware Study in the Roblox Ecosystem",
-        keywords=["C#", "Lua", "Digital Forensics", "Malware Analysis"],
+        keywords=["C#", ".NET", "Lua", "Digital Forensics", "Malware Analysis"],
         bullet_points=["Wrote a scraper to flag thousands of suspicious Model scripts from the Roblox toolbox API based on malware fingerprints.",
                        "Designed and implemented a Studio plugin to flag suspicious scripts in the Roblox Studio editor."],
         project_url="https://github.com/Erikzhou2021/CSE_588"
@@ -98,17 +98,18 @@ projects: list[ResumeProject] = [
         rep=4
     ),
     ResumeProject(
-        title="Proved Sharded Key-Value Store Protocol",
+        title="Sharded Key-Value Store Protocol Verification",
         keywords=["Distributed Systems", "Formal Verification", "Dafny"],
-        bullet_points=["Proved the safety of a sharded key-value store protocol using the Dafny verification tool."],
+        bullet_points=["Proved the safety of a sharded key-value store protocol using the Dafny verification tool.",
+                       "Verified the protocol's guarantees of fullness and disjointness of shards."],
         project_url="https://github.com/jzemgulys/p2-shardkeyvalstore",
         rep=4
     ),
     ResumeProject(
         title="Chess.com chrome extension",
-        keywords=["Typescript", "React", "Voice Recognition"],
+        keywords=["Typescript", "React", "SQL", "HTML", "CSS", "Voice Recognition"],
         bullet_points=["Developed a Chrome extension for Chess.com that reads the current board state to support visually impaired players.",
-                       "Implemented voice commands to allow players to make moves using voice recognition."],
+                       "Implemented voice commands to allow players to make moves using voice recognition by utilizing the Levenshtein distance algorithm."],
         project_url="https://github.com/enigmatic-bacon/ChessChromeExtension",
         rep=4
     ),
@@ -118,6 +119,14 @@ projects: list[ResumeProject] = [
         bullet_points=["Developed a search engine that uses PageRank and an inverted index to rank and retrieve relevant documents.",
                        "Deployed the search engine on AWS using Flask and React."],
         project_url="https://github.com/R-uFu-s/p5-searcheng",
+        rep=3
+    ),
+    ResumeProject(
+        title="Social Media Blog",
+        keywords=["SpringBoot", "Java", "React", "SQL", "AWS", "Angular"],
+        bullet_points=["Developed a social media blog application that allows users to create, read, update, and delete posts.",
+                       "Implemented the REST API, database interactions, and security features using Spring Boot"],
+        project_url=None,
         rep=3
     )
 ]

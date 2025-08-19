@@ -1,0 +1,110 @@
+\documentclass{resume}
+\ResumeName{Andrew Mahler}
+
+\usepackage{hyperref}
+\usepackage{xparse}
+
+\NewDocumentCommand{\resumeProject}{m m m o}{%
+  \item \textbf{#1} \,|\, \emph{#2}
+    \begin{itemize}
+        #3
+        \IfValueT{#4}{\ResumeUrl{#4}{Project Repo}}%
+    \end{itemize}
+}
+
+\begin{document}
+
+\ResumeContacts{
+  517-575-5610,%
+  \ResumeUrl{mailto:mahleran@umich.edu}{mahleran@umich.edu},%
+  \ResumeUrl{https://github.com/R-uFu-s}{github},%
+}
+
+\ResumeTitle
+
+\section{PROFILE}
+Disciplined, responsible and curious learner with advanced time management and organizational skills. Creative problem solver with a strong work ethic. Currently pursuing a career in computer science with an interest in applying PL theory to other CS sub-fields.
+
+\section{EDUCATION}
+\begin{itemize}
+    \item \textbf{University of Michigan} \emph{Ann Arbor, MI}
+    \begin{itemize}
+        \item Master of Science in Computer Science \hfill 2024-2025 | GPA: 3.8
+        \item Bachelor of Science in Computer Science, Minor in Spanish \hfill 2020-2024 | GPA: 3.9
+    \end{itemize}
+    \item \textbf{Relevant Coursework}: Programming and Data Structures | Introduction to Computer Organization | Discrete Math | Operating systems | Intensive Spanish | Formal Methods | Advanced Compilers | Advanced Computer \& Network Security
+\end{itemize}
+
+\section{WORK EXPERIENCE}
+\begin{itemize}
+    \item \textbf{University of Michigan, Future of Programming Lab} \hfill \emph{Ann Arbor, MI}
+    \\\emph{Researcher - RustViz: A Rust Visualization Learning Tool} \hfill \emph{May 2023 - Jan 2025}
+      \\\emph{\ResumeUrl{https://web.eecs.umich.edu/~comar/rustviz-vlhcc22.pdf}{Original Publication}}
+  \begin{itemize}
+      \item Designed and implemented a Rust compiler plugin that extracts information from the HIR and MIR of compiled example code that is then forwarded to a front-end that dynamically generates SVG diagrams. \ResumeUrl{https://github.com/rustviz/rustviz2}{Project Repo} 
+      \item Designed a md-book plugin to dynamically generate visualizations from source code embedded in mdbook files.
+      \item Developed a website using Rust's Actix framework to provide a better user interface for the RustViz software.
+  \end{itemize}
+  \item \textbf{University of Michigan, CSE Department} \hfill \emph{Ann Arbor, MI}
+  \\\emph{Instructional Aide - EECS 281 Data Structures and Algorithms} \hfill \emph{January 2023 - April 2024}
+  \begin{itemize}
+      \item Lead a weekly lab section, conducted weekly office hours, responded to questions on the class discussion board, and updated course materials to support EECS 281 students. 
+      \item Wrote exam questions and tested class projects.
+      \item Updated and tested the class autograder to facilitate faster submissions.
+  \end{itemize}
+  %\item \textbf{University of Michigan, CSP Spanish Tutor}
+  %\\\emph{Ann Arbor, MI}
+  %\\\emph{October 2021 - May 2022}
+  %\begin{itemize}
+      %\item Facilitated and instructed one-on-one tutoring sessions through the CSP tutoring program, providing support %to students by focusing on Spanish speaking ability, grammar, and writing.
+  %\end{itemize}
+  \item \textbf{American Red Cross Disaster Cycles Services} \hfill \emph{Ann Arbor and Detroit, MI}
+    \\\emph{AmeriCorps Member} \hfill \emph{June 2021 - August 2021}
+    \begin{itemize}
+        \item Performed Direct Action Team (DAT) runs responding to home fires across the city of Detroit.
+        \item Operated shelters and assisted in data collection for DR-4607 in the response effort to severe flooding in Wayne and Washtenaw County.
+        \item Assisted clients through the recovery process as a long-term-recovery caseworker.
+        \item Presented disaster-preparedness education information to youth programs in Washtenaw County.
+    \end{itemize}
+\end{itemize}
+
+\section[技术能力]{TECHNICAL SKILLS }
+\begin{itemize}
+  \item \textbf{Languages}: C++, C, Rust, Java, Python, C\#, Dafny, Ocaml, CUDA, SQL, Typescript, Javascript, Ada
+  \item \textbf{Frameworks \& Libraries}: React, Node.js, Flask, .NET
+  \item \textbf{Developer Tools \& Environments}: WSL, Ubuntu, git, Makefile, CMake, Maven, Docker, VScode
+\end{itemize}
+
+\section{PERSONAL PROJECTS}
+\begin{itemize}
+    % PROJECTS_START
+\resumeProject{Chess.com chrome extension}{Typescript, React, SQL, Voice Recognition}{%
+    \item Developed a Chrome extension for Chess.com that reads the current board state to support visually impaired players.
+    \item Implemented voice commands to allow players to make moves using voice recognition by utilizing the Levenshtein distance algorithm.
+    \ResumeUrl{https://github.com/enigmatic-bacon/ChessChromeExtension}{Project Repo}
+}
+\resumeProject{Social Media Blog}{SpringBoot, Java, React, SQL, AWS, Angular}{%
+    \item Developed a social media blog application that allows users to create, read, update, and delete posts.
+    \item Implemented the REST API, database interactions, and security features using Spring Boot
+}
+% PROJECTS_END
+\end{itemize}
+
+% \section{COMMUNITY INVOLVEMENT}
+
+% \begin{itemize}
+%   \item \textbf{First United Methodist Church, ESL Instructor}
+%   \\\emph{Ypsilanti, MI}
+%   \\\emph{May 2021 - August 2021}
+%   \begin{itemize}
+%       \item Instructed and tutored Spanish-speaking adults to improve their English and prepare for citizenship tests.
+%   \end{itemize}
+%     \item \textbf{Cristo Rey Community Kitchen, Volunteer}
+%   \\\emph{Lansing, MI}
+%   \\\emph{2015 - 2019}
+%   \begin{itemize}
+%       \item Provided and prepared meals for program participants in the greater Lansing community.
+%   \end{itemize}
+% \end{itemize}
+
+\end{document}
