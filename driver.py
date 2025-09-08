@@ -60,9 +60,9 @@ projects: list[ResumeProject] = [
     ),
     ResumeProject(
         title="Application of Machine Learning to MMA match prediction",
-        keywords=["Python", "Machine Learning", "Jupyter Notebook"],
+        keywords=["Python", "Jupyter Notebook", "LSTM"],
         bullet_points=["Developed a LSTM machine learning model to predict the outcome of MMA matches using data scraped from UFC.com.",
-                       "Successfully boosted prediction accuracy to over 60% with custom feature engineering"],
+                       "Successfully boosted prediction accuracy to over 60\% with custom feature engineering"],
         project_url="https://github.com/ajkapala21/EECS592"
         , rep=5
     ),
