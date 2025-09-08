@@ -107,7 +107,7 @@ projects: list[ResumeProject] = [
     ),
     ResumeProject(
         title="Chess.com chrome extension",
-        keywords=["Typescript", "React", "SQL", "HTML", "CSS", "Voice Recognition"],
+        keywords=["Typescript", "React", "SQL", "HTML", "CSS", "Voice Recognition", "JIRA"],
         bullet_points=["Developed a Chrome extension for Chess.com that reads the current board state to support visually impaired players.",
                        "Implemented voice commands to allow players to make moves using voice recognition by utilizing the Levenshtein distance algorithm."],
         project_url="https://github.com/enigmatic-bacon/ChessChromeExtension",
