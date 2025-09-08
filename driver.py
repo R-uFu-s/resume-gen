@@ -115,11 +115,11 @@ projects: list[ResumeProject] = [
     ),
     ResumeProject(
         title="Search Engine with PageRank and Inverted Index",
-        keywords=["Python", "Flask", "React", "AWS"],
-        bullet_points=["Developed a search engine that uses PageRank and an inverted index to rank and retrieve relevant documents.",
+        keywords=["Python", "Flask", "React", "AWS", "SQL", "Typescript"],
+        bullet_points=["Implemented a search engine that incorporated text analysis (tf-idf), an inverted index piplline (map-reduce), and the PageRank algorithm to rank documents",
                        "Deployed the search engine on AWS using Flask and React."],
         project_url="https://github.com/R-uFu-s/p5-searcheng",
-        rep=3
+        rep=4
     ),
     ResumeProject(
         title="Social Media Blog",
@@ -128,7 +128,15 @@ projects: list[ResumeProject] = [
                        "Implemented the REST API, database interactions, and security features using Spring Boot"],
         project_url=None,
         rep=3
-    )
+    ),
+    ResumeProject(
+        title="VoterDex - A Web App for Voter Information",
+        keywords=["Django", "Python", "React", "SQL", "AWS", "Selenium"],
+        bullet_points=["Developed scraping scripts with selenium to gather information on state, city, and county proposals given a user's address.",
+                       "Created a web application using Django and React to display the gathered information to users."],
+        project_url=None,
+        rep=2
+    ),
 ]
 
 def get_projects(keywords: set[str], num_projects=2) -> list[ResumeProject]:
